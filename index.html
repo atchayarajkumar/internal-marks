@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Internal Mark System</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <div class="header">
+      <h2>ST JOSEPH's COLLEGE OF ENGINEERING AND TECHNOLOGY</h2>
+      <h3>Computer Science and Engineering</h3>
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="controls">
+      <button onclick="addStudent()">Add Student</button>
+      <input type="text" id="search" placeholder="Search Student" />
+      <button onclick="toggleMode()">🌙 Dark Mode</button>
+      <button onclick="downloadPDF()">Download PDF</button>
+    </div>
+
+    <!-- MARK TABLE -->
+    <table id="markTable">
+      <tr>
+        <th>Name</th>
+        <th>Internal</th>
+        <th>Ass1</th>
+        <th>Ass2</th>
+        <th>MCQ1</th>
+        <th>MCQ2</th>
+        <th>Internal 60%</th>
+        <th>Total</th>
+        <th>Grace Mark</th>
+        <th>Final</th>
+      </tr>
+    </table>
+
+    <script src="script.js"></script>
+  </body>
+</html>
